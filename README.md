@@ -14,19 +14,18 @@ A simple e-commerce app built using **React, Vite, Redux Toolkit, Tailwind CSS**
 React • Vite • Redux Toolkit • React Router • Tailwind CSS • Axios • FakeStore API
 
 ## 📁 Folder Structure
-
 src/
 ├── pages/
-│    ├── ProductsPage.jsx
-│    ├── ProductDetailsPage.jsx
-│    └── CartPage.jsx
-│
+│ ├── ProductsPage.jsx
+│ ├── ProductDetailsPage.jsx
+│ └── CartPage.jsx
+
 ├── redux/
-│    ├── store.js
-│    └── slices/
-│         ├── productsSlice.js
-│         └── cartSlice.js
-│
+│ ├── store.js
+│ └── slices/
+│  ├── productsSlice.js
+│  └── cartSlice.js
+
 ├── App.jsx
 ├── main.jsx
 └── index.css
